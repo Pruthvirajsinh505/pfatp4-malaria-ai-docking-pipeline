@@ -1,0 +1,6 @@
+Ligand,Role,Vina_Affinity (kcal/mol),GNINA_CNN_Score (0-1)
+Cipargamin_KAE609,Positive_Control,-5.92,0.8425
+Chloroquine,Negative_Control,-4.74,0.7161
+RL-DFI,Candidate,-6.32,0.6725
+ET-47B,Candidate,-4.7,0.6231
+SJ733,Positive_Control,-7.01,0.5763
