@@ -1,0 +1,7 @@
+rdkit
+meeko
+py3Dmol
+pandas
+matplotlib
+seaborn
+requests
